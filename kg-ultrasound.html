@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>超声医学影像知识图谱</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="kg-body">
+  <header class="site-header">
+    <div class="logo">超声影像知识图谱</div>
+    <nav class="navbar">
+      <a href="index.html">返回个人主页</a>
+    </nav>
+  </header>
+
+  <main class="kg-main">
+    <section class="card">
+      <h1>基于 Web 的超声医学影像知识图谱</h1>
+      <p>
+        下面的交互式图谱示例使用 D3.js（基于 Web 的可视化库）构建，展示了
+        超声检查、解剖结构、病变类型、诊断结论 等实体之间的关系。
+      </p>
+      <div class="kg-intro-image">
+        <img src="images/1763115748281.png" alt="超声医学影像知识图谱介绍示意图" />
+      </div>
+      <div id="kgContainer"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>知识图谱示例仅用于教学演示，可扩展为与真实数据库/后端服务连接。</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="kg-ultrasound.js"></script>
+</body>
+</html>
